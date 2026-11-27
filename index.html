@@ -1,0 +1,1519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>THERMODAIRY | Dairy Processing</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f8fafb;
+  color: #263b49;
+  line-height: 1.7;
+}
+
+nav {
+  background: #173e59;
+  color: white;
+  padding: 18px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 17px;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #b8e2f0;
+}
+
+.hero {
+  background: linear-gradient(120deg, #173e59, #4c8ba8);
+  color: white;
+  text-align: center;
+  padding: 105px 8%;
+}
+
+.hero small {
+  letter-spacing: 3px;
+  color: #c7e8f3;
+}
+
+.hero h1 {
+  font-size: clamp(35px, 6vw, 58px);
+  line-height: 1.2;
+  margin: 20px 0;
+}
+
+.hero p {
+  max-width: 700px;
+  margin: auto;
+  color: #e2f1f6;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 12px 27px;
+  background: #e0f0f5;
+  color: #173e59;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: white;
+}
+
+section {
+  padding: 70px 8%;
+  scroll-margin-top: 75px;
+}
+
+.soft {
+  background: #edf4f7;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.section-title h2 {
+  font-size: 30px;
+  color: #173e59;
+}
+
+.section-title p {
+  color: #71838e;
+  margin-top: 8px;
+}
+
+.intro {
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  border: 1px solid #dce7ed;
+  box-shadow: 0 5px 18px rgba(20,50,70,0.05);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h3 {
+  color: #245d7d;
+  margin: 10px 0;
+}
+
+.icon {
+  font-size: 32px;
+}
+
+.tag {
+  color: #5589a3;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.info {
+  background: #eaf3f7;
+  padding: 17px;
+  border-radius: 10px;
+  margin-top: 15px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  margin-top: 20px;
+}
+
+th, td {
+  padding: 14px;
+  border: 1px solid #dce7ed;
+  text-align: left;
+}
+
+th {
+  background: #173e59;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background: #f0f6f8;
+}
+
+footer {
+  background: #173e59;
+  color: white;
+  text-align: center;
+  padding: 30px 15px;
+}
+
+input, select {
+  padding: 11px;
+  border: 1px solid #bdcbd3;
+  border-radius: 7px;
+  width: 100%;
+  margin: 8px 0 15px;
+}
+
+.result {
+  background: #e8f3f7;
+  padding: 15px;
+  border-radius: 8px;
+  margin-top: 12px;
+  color: #173e59;
+}
+
+.quiz-option {
+  display: block;
+  background: #f0f5f7;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.quiz-option:hover {
+  background: #dcecf3;
+}
+
+@media(max-width: 700px) {
+  nav {
+    flex-direction: column;
+    gap: 12px;
+  }
+  nav a {
+    margin: 0 5px;
+    font-size: 12px;
+  }
+  .hero {
+    padding: 75px 6%;
+  }
+  section {
+    padding: 50px 6%;
+  }
+  table {
+    font-size: 12px;
+  }
+  th, td {
+    padding: 8px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="logo">THERMODAIRY</div>
+  <div>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#methods">Methods</a>
+    <a href="#effects">Effects</a>
+    <a href="#quiz">Quiz</a>
+  </div>
+</nav>
+
+<header class="hero" id="home">
+  <small>DAIRY PROCESSING EDUCATIONAL WEBSITE</small>
+  <h1>HEAT TREATMENT<br>IN DAIRY PROCESSING</h1>
+  <p>
+    Explore the science of heating milk to improve
+    food safety, reduce harmful microorganisms and
+    extend product shelf life.
+  </p>
+  <a href="#about" class="btn">START LEARNING →</a>
+</header>
+
+<section id="about">
+  <div class="section-title">
+    <h2>Welcome to THERMODAIRY</h2>
+    <p>Understanding the science behind milk heat treatment</p>
+  </div>
+
+  <div class="intro">
+    <p>
+      Heat treatment is an important process in dairy
+      processing that involves applying heat to milk
+      to reduce harmful microorganisms and improve
+      its safety and shelf life. Milk is highly
+      perishable because it contains nutrients that
+      support microbial growth.
+    </p>
+    <br>
+    <p>
+      Different heat treatment methods use different
+      combinations of temperature and holding time
+      to achieve the desired microbial reduction.
+      However, excessive heating may affect milk
+      quality, including its flavour, protein structure
+      and nutritional value.
+    </p>
+  </div>
+</section>
+
+<section class="soft" id="objectives">
+  <div class="section-title">
+    <h2>Learning Objectives</h2>
+    <p>What you will learn from this website</p>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <div class="icon">📘</div>
+      <h3>Understand</h3>
+      <p>Explain the importance of heat treatment in dairy processing.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🌡️</div>
+      <h3>Identify</h3>
+      <p>Identify different heat treatment methods and their conditions.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🥛</div>
+      <h3>Explore</h3>
+      <p>Describe the effects of heating on milk quality.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🧮</div>
+      <h3>Calculate</h3>
+      <p>Perform basic calculations related to temperature and holding time.</p>
+    </div>
+  </div>
+</section>
+
+<section id="methods">
+  <div class="section-title">
+    <h2>Types of Heat Treatment</h2>
+    <p>Common heat treatment methods used in dairy processing</p>
+  </div>
+
+  <div class="cards">
+
+    <div class="card">
+      <div class="icon">🌡️</div>
+      <h3>Thermalisation</h3>
+      <p>
+        Thermalisation is a mild heat treatment used
+        to reduce the microbial load in raw milk before
+        further processing or storage.
+      </p>
+      <div class="info">
+        <strong>Typical condition:</strong><br>
+        60–69°C for 20 seconds
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="icon">🥛</div>
+      <h3>Low Pasteurisation</h3>
+      <p>
+        Low-temperature long-time pasteurisation
+        uses a relatively low temperature for a longer
+        holding time to destroy pathogenic microorganisms.
+      </p>
+      <div class="info">
+        <strong>Typical condition:</strong><br>
+        63°C for 30 minutes
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="icon">🔥</div>
+      <h3>High Pasteurisation</h3>
+      <p>
+        High-temperature short-time pasteurisation
+        applies higher temperatures for shorter
+        periods to reduce harmful microorganisms.
+      </p>
+      <div class="info">
+        <strong>Typical condition:</strong><br>
+        72°C for 15 seconds
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="icon">🏭</div>
+      <h3>Sterilisation</h3>
+      <p>
+        Sterilisation uses intensive heat treatment
+        to achieve commercial sterility and provide
+        a longer shelf life to dairy products.
+      </p>
+      <div class="info">
+        <strong>Examples from lecture notes:</strong><br>
+        110°C for 30 minutes<br>
+        130°C for 30 seconds<br>
+        145°C for 1 second
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="soft" id="conditions">
+  <div class="section-title">
+    <h2>Processing Conditions</h2>
+    <p>Relationship between temperature and holding time</p>
+  </div>
+
+  <div class="intro">
+    <p>
+      Temperature and holding time are important
+      factors in heat treatment. Generally, a higher
+      processing temperature requires a shorter
+      holding time to achieve the desired effect.
+    </p>
+  </div>
+
+  <table>
+    <tr>
+      <th>Method</th>
+      <th>Temperature</th>
+      <th>Holding Time</th>
+    </tr>
+    <tr>
+      <td>Thermalisation</td>
+      <td>60–69°C</td>
+      <td>20 seconds</td>
+    </tr>
+    <tr>
+      <td>Low Pasteurisation (LTLT)</td>
+      <td>63°C</td>
+      <td>30 minutes</td>
+    </tr>
+    <tr>
+      <td>High Pasteurisation (HTST)</td>
+      <td>72°C</td>
+      <td>15 seconds</td>
+    </tr>
+    <tr>
+      <td>High Pasteurisation</td>
+      <td>85°C</td>
+      <td>20 seconds</td>
+    </tr>
+    <tr>
+      <td>Sterilisation</td>
+      <td>110°C</td>
+      <td>30 minutes</td>
+    </tr>
+    <tr>
+      <td>Sterilisation</td>
+      <td>130°C</td>
+      <td>30 seconds</td>
+    </tr>
+    <tr>
+      <td>Sterilisation</td>
+      <td>145°C</td>
+      <td>1 second</td>
+    </tr>
+  </table>
+
+  <div class="info">
+    <strong>Important note:</strong>
+    These are illustrative processing conditions
+    from the course lecture notes. Actual processing
+    schedules depend on the product, equipment,
+    target microorganisms and applicable regulations.
+  </div>
+</section>
+
+<section id="effects">
+  <div class="section-title">
+    <h2>Effects of Heat Treatment on Milk Quality</h2>
+    <p>Heating can improve safety but may also change milk properties</p>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <div class="icon">🦠</div>
+      <h3>Microbial Quality</h3>
+      <p>
+        Heat treatment reduces or destroys many
+        microorganisms, including harmful pathogens
+        and spoilage organisms.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🧬</div>
+      <h3>Protein Changes</h3>
+      <p>
+        Heating can cause whey protein denaturation
+        and changes in interactions between milk proteins.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="icon">👅</div>
+      <h3>Flavour Changes</h3>
+      <p>
+        Intensive heating may produce cooked or
+        heated flavours due to chemical changes
+        in milk components.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🥛</div>
+      <h3>Nutritional Quality</h3>
+      <p>
+        Some heat-sensitive vitamins may decrease
+        during heating, depending on temperature
+        and processing time.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🎨</div>
+      <h3>Appearance</h3>
+      <p>
+        Intensive heating may affect the colour
+        and physical appearance of milk.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="icon">📦</div>
+      <h3>Shelf Life</h3>
+      <p>
+        Reducing microorganisms helps slow spoilage
+        and improve the storage life of dairy products.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="soft" id="advantages">
+  <div class="section-title">
+    <h2>Advantages and Disadvantages</h2>
+    <p>Understanding the benefits and limitations of heating milk</p>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <h3>✓ Advantages</h3>
+      <p>• Improves milk safety.</p>
+      <p>• Reduces harmful microorganisms.</p>
+      <p>• Helps extend shelf life.</p>
+      <p>• Supports safe dairy product production.</p>
+    </div>
+
+    <div class="card">
+      <h3>! Disadvantages</h3>
+      <p>• May reduce some heat-sensitive vitamins.</p>
+      <p>• May cause protein denaturation.</p>
+      <p>• May produce cooked flavours.</p>
+      <p>• May change milk appearance and properties.</p>
+    </div>
+  </div>
+</section>
+
+<section id="calculation">
+  <div class="section-title">
+    <h2>Calculation Corner</h2>
+    <p>Practise basic temperature and holding time conversions</p>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Temperature Conversion</h3>
+      <p>Convert temperature from Celsius to Fahrenheit.</p>
+
+      <label>Temperature (°C)</label>
+      <input type="number" id="celsius" placeholder="Enter temperature">
+
+      <button class="btn" onclick="convertTemp()">Calculate</button>
+
+      <div class="result" id="tempResult">
+        Your result will appear here.
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Holding Time Conversion</h3>
+      <p>Convert holding time from minutes to seconds.</p>
+
+      <label>Holding time (minutes)</label>
+      <input type="number" id="minutes" placeholder="Enter minutes">
+
+      <button class="btn" onclick="convertTime()">Calculate</button>
+
+      <div class="result" id="timeResult">
+        Your result will appear here.
+      </div>
+    </div>
+  </div>
+
+  <div class="info">
+    <strong>Formulas:</strong><br>
+    °F = (°C × 9/5) + 32<br>
+    Seconds = Minutes × 60
+  </div>
+</section>
+
+<section class="soft" id="quiz">
+  <div class="section-title">
+    <h2>Test Your Knowledge</h2>
+    <p>Check your understanding of heat treatment</p>
+  </div>
+
+  <div class="card" style="max-width:700px; margin:auto;">
+    <h3>Question 1</h3>
+    <p>What is the main purpose of heat treatment in milk?</p>
+
+    <label class="quiz-option">
+      <input type="radio" name="q1" value="a" style="width:auto;">
+      To increase the fat content
+    </label>
+
+    <label class="quiz-option">
+      <input type="radio" name="q1" value="b" style="width:auto;">
+      To reduce harmful microorganisms
+    </label>
+
+    <label class="quiz-option">
+      <input type="radio" name="q1" value="c" style="width:auto;">
+      To increase the water content
+    </label>
+
+    <hr style="margin:20px 0;">
+
+    <h3>Question 2</h3>
+    <p>What is the typical LTLT pasteurisation condition?</p>
+
+    <label class="quiz-option">
+      <input type="radio" name="q2" value="a" style="width:auto;">
+      63°C for 30 minutes
+    </label>
+
+    <label class="quiz-option">
+      <input type="radio" name="q2" value="b" style="width:auto;">
+      145°C for 1 second
+    </label>
+
+    <label class="quiz-option">
+      <input type="radio" name="q2" value="c" style="width:auto;">
+      40°C for 10 minutes
+    </label>
+
+    <hr style="margin:20px 0;">
+
+    <h3>Question 3</h3>
+    <p>Which milk component may undergo denaturation during heating?</p>
+
+    <label class="quiz-option">
+      <input type="radio" name="q3" value="a" style="width:auto;">
+      Water
+    </label>
+
+    <label class="quiz-option">
+      <input type="radio" name="q3" value="b" style="width:auto;">
+      Minerals
+    </label>
+
+    <label class="quiz-option">
+      <input type="radio" name="q3" value="c" style="width:auto;">
+      Whey proteins
+    </label>
+
+    <button class="btn" onclick="checkQuiz()">Submit Answers</button>
+
+    <div class="result" id="quizResult">
+      Your quiz score will appear here.
+    </div>
+  </div>
+</section>
+
+<section id="references">
+  <div class="section-title">
+    <h2>References and Learning Resources</h2>
+    <p>Sources for further reading</p>
+  </div>
+
+  <div class="card">
+    <h3>Course Learning Material</h3>
+    <p>
+      Dairy Processing Lecture Notes.
+      Heat Treatment in Dairy Processing.
+    </p>
+    <br>
+    <h3>Additional References</h3>
+    <p>
+      Scientific references and relevant food
+      processing resources will be added here
+      during the development of this website.
+    </p>
+  </div>
+</section>
+
+<footer>
+  <h3>THERMODAIRY</h3>
+  <p>Heat Treatment in Dairy Processing</p>
+  <p>Interactive Educational Website</p>
+  <p>© 2026 THERMODAIRY</p>
+</footer>
+
+<script>
+function convertTemp() {
+  let c = parseFloat(document.getElementById("celsius").value);
+
+  if (isNaN(c)) {
+    document.getElementById("tempResult").innerHTML =
+      "Please enter a valid temperature.";
+    return;
+  }
+
+  let f = (c * 9/5) + 32;
+
+  document.getElementById("tempResult").innerHTML =
+    c + " °C = " + f.toFixed(2) + " °F";
+}
+
+function convertTime() {
+  let m = parseFloat(document.getElementById("minutes").value);
+
+  if (isNaN(m) || m < 0) {
+    document.getElementById("timeResult").innerHTML =
+      "Please enter a valid holding time.";
+    return;
+  }
+
+  let seconds = m * 60;
+
+  document.getElementById("timeResult").innerHTML =
+    m + " minutes = " + seconds + " seconds";
+}
+
+function checkQuiz() {
+  let answers = {
+    q1: "b",<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>THERMODAIRY | Dairy Processing</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f8fafb;
+  color: #263b49;
+  line-height: 1.7;
+}
+
+nav {
+  background: #173e59;
+  color: white;
+  padding: 18px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 17px;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #b8e2f0;
+}
+
+.hero {
+  background: linear-gradient(120deg, #173e59, #4c8ba8);
+  color: white;
+  text-align: center;
+  padding: 105px 8%;
+}
+
+.hero small {
+  letter-spacing: 3px;
+  color: #c7e8f3;
+}
+
+.hero h1 {
+  font-size: clamp(35px, 6vw, 58px);
+  line-height: 1.2;
+  margin: 20px 0;
+}
+
+.hero p {
+  max-width: 700px;
+  margin: auto;
+  color: #e2f1f6;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 12px 27px;
+  background: #e0f0f5;
+  color: #173e59;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: white;
+}
+
+section {
+  padding: 70px 8%;
+  scroll-margin-top: 75px;
+}
+
+.soft {
+  background: #edf4f7;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.section-title h2 {
+  font-size: 30px;
+  color: #173e59;
+}
+
+.section-title p {
+  color: #71838e;
+  margin-top: 8px;
+}
+
+.intro {
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  border: 1px solid #dce7ed;
+  box-shadow: 0 5px 18px rgba(20,50,70,0.05);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h3 {
+  color: #245d7d;
+  margin: 10px 0;
+}
+
+.icon {
+  font-size: 32px;
+}
+
+.tag {
+  color: #5589a3;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.info {
+  background: #eaf3f7;
+  padding: 17px;
+  border-radius: 10px;
+  margin-top: 15px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  margin-top: 20px;
+}
+
+th, td {
+  padding: 14px;
+  border: 1px solid #dce7ed;
+  text-align: left;
+}
+
+th {
+  background: #173e59;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background: #f0f6f8;
+}
+
+footer {
+  background: #173e59;
+  color: white;
+  text-align: center;
+  padding: 30px 15px;
+}
+
+input, select {
+  padding: 11px;
+  border: 1px solid #bdcbd3;
+  border-radius: 7px;
+  width: 100%;
+  margin: 8px 0 15px;
+}
+
+.result {
+  background: #e8f3f7;
+  padding: 15px;
+  border-radius: 8px;
+  margin-top: 12px;
+  color: #173e59;
+}
+
+.quiz-option {
+  display: block;
+  background: #f0f5f7;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.quiz-option:hover {
+  background: #dcecf3;
+}
+
+@media(max-width: 700px) {
+  nav {
+    flex-direction: column;
+    gap: 12px;
+  }
+  nav a {
+    margin: 0 5px;
+    font-size: 12px;
+  }
+  .hero {
+    padding: 75px 6%;
+  }
+  section {
+    padding: 50px 6%;
+  }
+  table {
+    font-size: 12px;
+  }
+  th, td {
+    padding: 8px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="logo">THERMODAIRY</div>
+  <div>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#methods">Methods</a>
+    <a href="#effects">Effects</a>
+    <a href="#quiz">Quiz</a>
+  </div>
+</nav>
+
+<header class="hero" id="home">
+  <small>DAIRY PROCESSING EDUCATIONAL WEBSITE</small>
+  <h1>HEAT TREATMENT<br>IN DAIRY PROCESSING</h1>
+  <p>
+    Explore the science of heating milk to improve
+    food safety, reduce harmful microorganisms and
+    extend product shelf life.
+  </p>
+  <a href="#about" class="btn">START LEARNING →</a>
+</header>
+
+<section id="about">
+  <div class="section-title">
+    <h2>Welcome to THERMODAIRY</h2>
+    <p>Understanding the science behind milk heat treatment</p>
+  </div>
+
+  <div class="intro">
+    <p>
+      Heat treatment is an important process in dairy
+      processing that involves applying heat to milk
+      to reduce harmful microorganisms and improve
+      its safety and shelf life. Milk is highly
+      perishable because it contains nutrients that
+      support microbial growth.
+    </p>
+    <br>
+    <p>
+      Different heat treatment methods use different
+      combinations of temperature and holding time
+      to achieve the desired microbial reduction.
+      However, excessive heating may affect milk
+      quality, including its flavour, protein structure
+      and nutritional value.
+    </p>
+  </div>
+</section>
+
+<section class="soft" id="objectives">
+  <div class="section-title">
+    <h2>Learning Objectives</h2>
+    <p>What you will learn from this website</p>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <div class="icon">📘</div>
+      <h3>Understand</h3>
+      <p>Explain the importance of heat treatment in dairy processing.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🌡️</div>
+      <h3>Identify</h3>
+      <p>Identify different heat treatment methods and their conditions.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🥛</div>
+      <h3>Explore</h3>
+      <p>Describe the effects of heating on milk quality.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🧮</div>
+      <h3>Calculate</h3>
+      <p>Perform basic calculations related to temperature and holding time.</p>
+    </div>
+  </div>
+</section>
+
+<section id="methods">
+  <div class="section-title">
+    <h2>Types of Heat Treatment</h2>
+    <p>Common heat treatment methods used in dairy processing</p>
+  </div>
+
+  <div class="cards">
+
+    <div class="card">
+      <div class="icon">🌡️</div>
+      <h3>Thermalisation</h3>
+      <p>
+        Thermalisation is a mild heat treatment used
+        to reduce the microbial load in raw milk before
+        further processing or storage.
+      </p>
+      <div class="info">
+        <strong>Typical condition:</strong><br>
+        60–69°C for 20 seconds
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="icon">🥛</div>
+      <h3>Low Pasteurisation</h3>
+      <p>
+        Low-temperature long-time pasteurisation
+        uses a relatively low temperature for a longer
+        holding time to destroy pathogenic microorganisms.
+      </p>
+      <div class="info">
+        <strong>Typical condition:</strong><br>
+        63°C for 30 minutes
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="icon">🔥</div>
+      <h3>High Pasteurisation</h3>
+      <p>
+        High-temperature short-time pasteurisation
+        applies higher temperatures for shorter
+        periods to reduce harmful microorganisms.
+      </p>
+      <div class="info">
+        <strong>Typical condition:</strong><br>
+        72°C for 15 seconds
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="icon">🏭</div>
+      <h3>Sterilisation</h3>
+      <p>
+        Sterilisation uses intensive heat treatment
+        to achieve commercial sterility and provide
+        a longer shelf life to dairy products.
+      </p>
+      <div class="info">
+        <strong>Examples from lecture notes:</strong><br>
+        110°C for 30 minutes<br>
+        130°C for 30 seconds<br>
+        145°C for 1 second
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="soft" id="conditions">
+  <div class="section-title">
+    <h2>Processing Conditions</h2>
+    <p>Relationship between temperature and holding time</p>
+  </div>
+
+  <div class="intro">
+    <p>
+      Temperature and holding time are important
+      factors in heat treatment. Generally, a higher
+      processing temperature requires a shorter
+      holding time to achieve the desired effect.
+    </p>
+  </div>
+
+  <table>
+    <tr>
+      <th>Method</th>
+      <th>Temperature</th>
+      <th>Holding Time</th>
+    </tr>
+    <tr>
+      <td>Thermalisation</td>
+      <td>60–69°C</td>
+      <td>20 seconds</td>
+    </tr>
+    <tr>
+      <td>Low Pasteurisation (LTLT)</td>
+      <td>63°C</td>
+      <td>30 minutes</td>
+    </tr>
+    <tr>
+      <td>High Pasteurisation (HTST)</td>
+      <td>72°C</td>
+      <td>15 seconds</td>
+    </tr>
+    <tr>
+      <td>High Pasteurisation</td>
+      <td>85°C</td>
+      <td>20 seconds</td>
+    </tr>
+    <tr>
+      <td>Sterilisation</td>
+      <td>110°C</td>
+      <td>30 minutes</td>
+    </tr>
+    <tr>
+      <td>Sterilisation</td>
+      <td>130°C</td>
+      <td>30 seconds</td>
+    </tr>
+    <tr>
+      <td>Sterilisation</td>
+      <td>145°C</td>
+      <td>1 second</td>
+    </tr>
+  </table>
+
+  <div class="info">
+    <strong>Important note:</strong>
+    These are illustrative processing conditions
+    from the course lecture notes. Actual processing
+    schedules depend on the product, equipment,
+    target microorganisms and applicable regulations.
+  </div>
+</section>
+
+<section id="effects">
+  <div class="section-title">
+    <h2>Effects of Heat Treatment on Milk Quality</h2>
+    <p>Heating can improve safety but may also change milk properties</p>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <div class="icon">🦠</div>
+      <h3>Microbial Quality</h3>
+      <p>
+        Heat treatment reduces or destroys many
+        microorganisms, including harmful pathogens
+        and spoilage organisms.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🧬</div>
+      <h3>Protein Changes</h3>
+      <p>
+        Heating can cause whey protein denaturation
+        and changes in interactions between milk proteins.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="icon">👅</div>
+      <h3>Flavour Changes</h3>
+      <p>
+        Intensive heating may produce cooked or
+        heated flavours due to chemical changes
+        in milk components.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🥛</div>
+      <h3>Nutritional Quality</h3>
+      <p>
+        Some heat-sensitive vitamins may decrease
+        during heating, depending on temperature
+        and processing time.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🎨</div>
+      <h3>Appearance</h3>
+      <p>
+        Intensive heating may affect the colour
+        and physical appearance of milk.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="icon">📦</div>
+      <h3>Shelf Life</h3>
+      <p>
+        Reducing microorganisms helps slow spoilage
+        and improve the storage life of dairy products.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="soft" id="advantages">
+  <div class="section-title">
+    <h2>Advantages and Disadvantages</h2>
+    <p>Understanding the benefits and limitations of heating milk</p>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <h3>✓ Advantages</h3>
+      <p>• Improves milk safety.</p>
+      <p>• Reduces harmful microorganisms.</p>
+      <p>• Helps extend shelf life.</p>
+      <p>• Supports safe dairy product production.</p>
+    </div>
+
+    <div class="card">
+      <h3>! Disadvantages</h3>
+      <p>• May reduce some heat-sensitive vitamins.</p>
+      <p>• May cause protein denaturation.</p>
+      <p>• May produce cooked flavours.</p>
+      <p>• May change milk appearance and properties.</p>
+    </div>
+  </div>
+</section>
+
+<section id="calculation">
+  <div class="section-title">
+    <h2>Calculation Corner</h2>
+    <p>Practise basic temperature and holding time conversions</p>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Temperature Conversion</h3>
+      <p>Convert temperature from Celsius to Fahrenheit.</p>
+
+      <label>Temperature (°C)</label>
+      <input type="number" id="celsius" placeholder="Enter temperature">
+
+      <button class="btn" onclick="convertTemp()">Calculate</button>
+
+      <div class="result" id="tempResult">
+        Your result will appear here.
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Holding Time Conversion</h3>
+      <p>Convert holding time from minutes to seconds.</p>
+
+      <label>Holding time (minutes)</label>
+      <input type="number" id="minutes" placeholder="Enter minutes">
+
+      <button class="btn" onclick="convertTime()">Calculate</button>
+
+      <div class="result" id="timeResult">
+        Your result will appear here.
+      </div>
+    </div>
+  </div>
+
+  <div class="info">
+    <strong>Formulas:</strong><br>
+    °F = (°C × 9/5) + 32<br>
+    Seconds = Minutes × 60
+  </div>
+</section>
+
+<section class="soft" id="quiz">
+  <div class="section-title">
+    <h2>Test Your Knowledge</h2>
+    <p>Check your understanding of heat treatment</p>
+  </div>
+
+  <div class="card" style="max-width:700px; margin:auto;">
+    <h3>Question 1</h3>
+    <p>What is the main purpose of heat treatment in milk?</p>
+
+    <label class="quiz-option">
+      <input type="radio" name="q1" value="a" style="width:auto;">
+      To increase the fat content
+    </label>
+
+    <label class="quiz-option">
+      <input type="radio" name="q1" value="b" style="width:auto;">
+      To reduce harmful microorganisms
+    </label>
+
+    <label class="quiz-option">
+      <input type="radio" name="q1" value="c" style="width:auto;">
+      To increase the water content
+    </label>
+
+    <hr style="margin:20px 0;">
+
+    <h3>Question 2</h3>
+    <p>What is the typical LTLT pasteurisation condition?</p>
+
+    <label class="quiz-option">
+      <input type="radio" name="q2" value="a" style="width:auto;">
+      63°C for 30 minutes
+    </label>
+
+    <label class="quiz-option">
+      <input type="radio" name="q2" value="b" style="width:auto;">
+      145°C for 1 second
+    </label>
+
+    <label class="quiz-option">
+      <input type="radio" name="q2" value="c" style="width:auto;">
+      40°C for 10 minutes
+    </label>
+
+    <hr style="margin:20px 0;">
+
+    <h3>Question 3</h3>
+    <p>Which milk component may undergo denaturation during heating?</p>
+
+    <label class="quiz-option">
+      <input type="radio" name="q3" value="a" style="width:auto;">
+      Water
+    </label>
+
+    <label class="quiz-option">
+      <input type="radio" name="q3" value="b" style="width:auto;">
+      Minerals
+    </label>
+
+    <label class="quiz-option">
+      <input type="radio" name="q3" value="c" style="width:auto;">
+      Whey proteins
+    </label>
+
+    <button class="btn" onclick="checkQuiz()">Submit Answers</button>
+
+    <div class="result" id="quizResult">
+      Your quiz score will appear here.
+    </div>
+  </div>
+</section>
+
+<section id="references">
+  <div class="section-title">
+    <h2>References and Learning Resources</h2>
+    <p>Sources for further reading</p>
+  </div>
+
+  <div class="card">
+    <h3>Course Learning Material</h3>
+    <p>
+      Dairy Processing Lecture Notes.
+      Heat Treatment in Dairy Processing.
+    </p>
+    <br>
+    <h3>Additional References</h3>
+    <p>
+      Scientific references and relevant food
+      processing resources will be added here
+      during the development of this website.
+    </p>
+  </div>
+</section>
+
+<footer>
+  <h3>THERMODAIRY</h3>
+  <p>Heat Treatment in Dairy Processing</p>
+  <p>Interactive Educational Website</p>
+  <p>© 2026 THERMODAIRY</p>
+</footer>
+
+<script>
+function convertTemp() {
+  let c = parseFloat(document.getElementById("celsius").value);
+
+  if (isNaN(c)) {
+    document.getElementById("tempResult").innerHTML =
+      "Please enter a valid temperature.";
+    return;
+  }
+
+  let f = (c * 9/5) + 32;
+
+  document.getElementById("tempResult").innerHTML =
+    c + " °C = " + f.toFixed(2) + " °F";
+}
+
+function convertTime() {
+  let m = parseFloat(document.getElementById("minutes").value);
+
+  if (isNaN(m) || m < 0) {
+    document.getElementById("timeResult").innerHTML =
+      "Please enter a valid holding time.";
+    return;
+  }
+
+  let seconds = m * 60;
+
+  document.getElementById("timeResult").innerHTML =
+    m + " minutes = " + seconds + " seconds";
+}
+
+function checkQuiz() {
+  let answers = {
+    q1: "b",
+    q2: "a",
+    q3: "c"
+  };
+
+  let score = 0;
+  let total = 3;
+
+  for (let question in answers) {
+    let selected = document.querySelector(
+      'input[name="' + question + '"]:checked'
+    );
+
+    if (selected && selected.value === answers[question]) {
+      score++;
+    }
+  }
+
+  document.getElementById("quizResult").innerHTML =
+    "You scored " + score + " out of " + total + "!";
+}
+</script>
+
+</body>
+</html>
+    q2: "a",
+    q3: "c"
+  };
+
+  let score = 0;
+  let total = 3;
+
+  for (let question in answers) {
+    let selected = document.querySelector(
+      'input[name="' + question + '"]:checked'
+    );
+
+    if (selected && selected.value === answers[question]) {
+      score++;
+    }
+  }
+
+  document.getElementById("quizResult").innerHTML =
+    "You scored " + score + " out of " + total + "!";
+}
+</script>
+
+</body>
+</html>
